@@ -11,38 +11,69 @@
     <h1>Food Order App</h1>
     <div class="menu">
       <div class="menu-item">
-        <img src="burger.jpg" alt="Burger">
+        <div class="food-art" aria-label="Burger">
+          <svg viewBox="0 0 240 160" xmlns="http://www.w3.org/2000/svg">
+            <rect width="240" height="160" rx="14" fill="#fef3c7"/>
+            <path d="M52 82 C52 38, 188 38, 188 82 Z" fill="#d97706"/>
+            <circle cx="92" cy="56" r="3" fill="#fde68a"/><circle cx="118" cy="48" r="3" fill="#fde68a"/><circle cx="148" cy="58" r="3" fill="#fde68a"/><circle cx="132" cy="68" r="3" fill="#fde68a"/>
+            <path d="M46 86 Q68 96 90 86 T134 86 T178 86 T194 86" stroke="#22c55e" stroke-width="10" fill="none" stroke-linecap="round"/>
+            <rect x="48" y="92" width="144" height="10" rx="4" fill="#facc15"/>
+            <rect x="46" y="100" width="148" height="16" rx="8" fill="#7c2d12"/>
+            <rect x="52" y="116" width="136" height="18" rx="9" fill="#d97706"/>
+          </svg>
+        </div>
         <div class="item-info">
           <h3>Burger</h3>
           <p>$5.99</p>
-          <button class="add-to-cart" data-name="Burger" data-price="5.99">Add to Cart</button>
+          <button type="button" class="add-to-cart" data-name="Burger" data-price="5.99">Add to Cart</button>
         </div>
       </div>
       <div class="menu-item">
-        <img src="pizza.jpg" alt="Pizza">
+        <div class="food-art" aria-label="Pizza">
+          <svg viewBox="0 0 240 160" xmlns="http://www.w3.org/2000/svg">
+            <rect width="240" height="160" rx="14" fill="#fee2e2"/>
+            <path d="M120 26 L186 128 Q120 144 54 128 Z" fill="#d97706"/>
+            <path d="M120 34 L175 118 Q120 132 65 118 Z" fill="#facc15"/>
+            <circle cx="120" cy="72" r="10" fill="#dc2626"/>
+            <circle cx="98" cy="100" r="11" fill="#dc2626"/>
+            <circle cx="142" cy="98" r="10" fill="#dc2626"/>
+            <circle cx="120" cy="112" r="8" fill="#dc2626"/>
+            <circle cx="110" cy="86" r="4" fill="#16a34a"/>
+            <circle cx="134" cy="78" r="4" fill="#16a34a"/>
+          </svg>
+        </div>
         <div class="item-info">
           <h3>Pizza</h3>
           <p>$8.99</p>
-          <button class="add-to-cart" data-name="Pizza" data-price="8.99">Add to Cart</button>
+          <button type="button" class="add-to-cart" data-name="Pizza" data-price="8.99">Add to Cart</button>
         </div>
       </div>
       <div class="menu-item">
-        <img src="pasta.jpg" alt="Pasta">
+        <div class="food-art" aria-label="Pasta">
+          <svg viewBox="0 0 240 160" xmlns="http://www.w3.org/2000/svg">
+            <rect width="240" height="160" rx="14" fill="#e0f2fe"/>
+            <ellipse cx="120" cy="92" rx="68" ry="26" fill="#f8fafc" stroke="#cbd5e1" stroke-width="3"/>
+            <path d="M62 94 Q88 54 120 82 T178 92" fill="none" stroke="#f59e0b" stroke-width="10" stroke-linecap="round"/>
+            <path d="M72 98 Q105 64 134 92 T170 86" fill="none" stroke="#fbbf24" stroke-width="9" stroke-linecap="round"/>
+            <circle cx="102" cy="84" r="10" fill="#dc2626"/>
+            <circle cx="138" cy="88" r="9" fill="#dc2626"/>
+            <ellipse cx="120" cy="72" rx="10" ry="5" fill="#16a34a" transform="rotate(-18 120 72)"/>
+            <path d="M52 96 Q56 132 120 132 Q184 132 188 96 Z" fill="#e2e8f0"/>
+          </svg>
+        </div>
         <div class="item-info">
           <h3>Pasta</h3>
           <p>$7.49</p>
-          <button class="add-to-cart" data-name="Pasta" data-price="7.49">Add to Cart</button>
+          <button type="button" class="add-to-cart" data-name="Pasta" data-price="7.49">Add to Cart</button>
         </div>
       </div>
     </div>
 
     <div class="cart">
       <h2>Your Cart</h2>
-      <ul id="cart-items">
-        <!-- Cart items will appear here -->
-      </ul>
+      <ul id="cart-items"></ul>
       <p>Total: $<span id="total-price">0.00</span></p>
-      <button id="place-order" disabled>Place Order</button>
+      <button type="button" id="place-order" disabled>Place Order</button>
     </div>
   </div>
 
